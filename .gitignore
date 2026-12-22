@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Vite production build output
+dist/
+dist-ssr/
+
+# Local environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# Android / Gradle generated artifacts & signing secrets
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/captures/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

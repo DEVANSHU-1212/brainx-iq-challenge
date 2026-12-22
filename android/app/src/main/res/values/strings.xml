@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BRAINX – IQ CHALLENGE</string>
+    <string name="title_activity_main">BRAINX – IQ CHALLENGE</string>
+    <string name="package_name">com.brainx.iqchallenge</string>
+    <string name="custom_url_scheme">com.brainx.iqchallenge</string>
+</resources>

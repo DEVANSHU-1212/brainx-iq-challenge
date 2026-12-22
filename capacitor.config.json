@@ -1,0 +1,15 @@
+{
+  "appId": "com.brainx.iqchallenge",
+  "appName": "BRAINX – IQ CHALLENGE",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#cfa174",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
